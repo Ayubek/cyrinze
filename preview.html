@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyrinze — Préview</title>
+<style>
+  @font-face {
+    font-family: 'Cyrinze';
+    src: url('Cyrinze.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Cyrinze', sans-serif;
+    background: #fafafa;
+    color: #1a1a1a;
+    line-height: 1.6;
+    padding: 40px 20px;
+  }
+  .container { max-width: 900px; margin: 0 auto; }
+  h1 { font-size: 2.5rem; margin-bottom: 8px; letter-spacing: 1px; }
+  .subtitle { color: #666; font-size: 1.1rem; margin-bottom: 40px; }
+  .section { margin-bottom: 48px; }
+  .section-title {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #999;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 8px;
+  }
+  .alphabet {
+    font-size: 2rem;
+    line-height: 1.8;
+    word-spacing: 0.3em;
+    background: white;
+    padding: 24px;
+    border-radius: 8px;
+    border: 1px solid #e8e8e8;
+  }
+  .sample {
+    font-size: 1.5rem;
+    line-height: 2;
+    background: white;
+    padding: 24px;
+    border-radius: 8px;
+    border: 1px solid #e8e8e8;
+  }
+  .compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  .compare-box {
+    background: white;
+    padding: 24px;
+    border-radius: 8px;
+    border: 1px solid #e8e8e8;
+  }
+  .compare-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #aaa;
+    margin-bottom: 12px;
+  }
+  .compare-text { font-size: 1.8rem; }
+  .sizes { display: flex; gap: 32px; flex-wrap: wrap; align-items: baseline; }
+  .size-item { text-align: center; }
+  .size-label { font-size: 0.7rem; color: #aaa; margin-top: 8px; }
+  . Pangram { font-size: 1.3rem; }
+  footer {
+    text-align: center;
+    color: #aaa;
+    font-size: 0.85rem;
+    margin-top: 60px;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e0;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Cyrinze</h1>
+  <p class="subtitle">Kyrillische Erweiterung von Quinze Narrow — geometrische schmale Sans</p>
+
+  <div class="section">
+    <div class="section-title">Großbuchstaben</div>
+    <div class="alphabet">А Б В Г Д Е Ё Ж З И Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ъ Ы Ь Э Ю Я</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Kleinbuchstaben</div>
+    <div class="alphabet">а б в г д е ё ж з и й к л м н о п р с т у ф х ц ч ш щ ъ ы ь э ю я</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Vergleich Latein / Kyrillisch</div>
+    <div class="compare">
+      <div class="compare-box">
+        <div class="compare-label">Latein</div>
+        <div class="compare-text">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz</div>
+      </div>
+      <div class="compare-box">
+        <div class="compare-label">Кириллица</div>
+        <div class="compare-text">АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ<br>абвгдеёжзийклмнопрстуфхцчшщъыьэюя</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Beispieltext</div>
+    <div class="sample">
+      Съешь ещё этих мягких французских булок, да выпей чаю.<br>
+      Прочие были бы рады, да не пришлось им туго.<br>
+      Быстрая коричневая лиса прыгает через ленивую собаку.
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Schriftgrößen</div>
+    <div class="sizes">
+      <div class="size-item">
+        <div style="font-size: 2.5rem;">Артём</div>
+        <div class="size-label">40px</div>
+      </div>
+      <div class="size-item">
+        <div style="font-size: 1.8rem;">Артём</div>
+        <div class="size-label">28px</div>
+      </div>
+      <div class="size-item">
+        <div style="font-size: 1.2rem;">Артём</div>
+        <div class="size-label">18px</div>
+      </div>
+      <div class="size-item">
+        <div style="font-size: 0.9rem;">Артём</div>
+        <div class="size-label">14px</div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    Cyrinze.ttf · 66 kyrillische Glyphen · basieren auf Quinze Narrow
+  </footer>
+</div>
+</body>
+</html>
